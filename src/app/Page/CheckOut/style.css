@@ -1,0 +1,502 @@
+.check-out-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 100vw;
+    background-color: white;
+    align-items: center;
+}
+
+.check-out-inner-container {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 100%;
+    min-width: 320px;
+    max-width: 1920px;
+    min-height: 600px;
+    max-height: 1080px;
+    background-color: #FDF6E3;
+}
+
+.check-out-input-container {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    max-width: 1220px;
+    height: 100%;
+    flex: 1;
+}
+
+.check-out-input-header {
+    font-size: 48px;
+    width: max-content;
+    margin: 20px auto 60px;
+}
+
+.check-out-vehicle-license-input-wrapper {
+    width: 530px;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+    height: max-content;
+}
+
+.check-out-vehicle-license-input-header {
+    margin-top: 0;
+    font-size: 24px;
+    margin-bottom: 0;
+}
+
+.check-out-vehicle-license-input {
+    width: 100%;
+    height: 48px;
+    border: none;
+    border-radius: 10px;
+    background-color: #EDE5CD;
+    font-size: 24px;
+    box-sizing: border-box;
+    padding-left: 20px;
+    font-family: "JetBrains Mono", monospace;
+    outline: none;
+}
+
+.check-out-vehicle-license-input:disabled {
+    cursor: not-allowed;
+}
+
+.check-out-payment-option-dropdown-wrapper {
+    width: 530px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.check-out-payment-option-dropdown-container {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.check-out-payment-option-dropdown-header {
+    font-size: 24px;
+    margin-bottom: 0;
+    margin-top: 15px;
+}
+
+.check-out-payment-option-dropdown {
+    width: 100%;
+    height: 48px;
+    border: none;
+    border-radius: 10px;
+    background-color: #EDE5CD;
+    font-size: 24px;
+    box-sizing: border-box;
+    padding-left: 20px;
+    font-family: "JetBrains Mono", monospace;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.triangle-down-payment-option-check-out {
+    position: absolute;
+    width: 0;
+    height: 0;
+    bottom: 10px;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-top: 25px solid #FDF6E3;
+    border-radius: 3px;
+    right: 20px;
+    transition: border-top 200ms ease;
+}
+
+.check-out-payment-option-dropdown:hover {
+    cursor: pointer;
+}
+
+.check-out-payment-option-dropdown:hover .triangle-down-payment-option-check-out {
+    border-top: 25px solid #E3D9C0;
+}
+
+.check-out-payment-option-dropdown-list-container {
+    position: absolute;
+    top: 52px;
+    z-index: 1;
+}
+
+.check-out-payment-option-dropdown-list {
+    width: 530px;
+    height: 48px;
+    border: none;
+    background-color: #EDE5CD;
+    font-size: 24px;
+    box-sizing: border-box;
+    padding-left: 20px;
+    font-family: "JetBrains Mono", monospace;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    transition: background-color 200ms ease;
+}
+
+.check-out-payment-option-dropdown-list:hover {
+    cursor: pointer;
+    background-color: #E3D9C0;
+}
+
+.check-out-payment-option-dropdown-list:first-of-type {
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+}
+
+.check-out-payment-option-dropdown-list:not(:first-of-type):not(:last-of-type) {
+    border-radius: 0;
+    border-top: 1px solid black;
+}
+
+.check-out-payment-option-dropdown-list:last-of-type {
+    border-top: 1px solid black;
+    border-top-right-radius: 0;
+    border-top-left-radius: 0;
+}
+
+.check-out-payment-option-dropdown-list:only-of-type {
+    border-top: none;
+    border-radius: 10px;
+}
+
+.entrance-camera-check-out-wrapper {
+    margin-right: auto;
+    margin-left: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 545px;
+    height: 260px;
+    margin-top: 20px;
+}
+
+.entrance-camera-check-out {
+    border-radius: 10px;
+    width: 97%;
+    height: 97%;
+    background-color: #65625B;
+    position: relative;
+}
+.entrance-camera-checkout-header {
+    width: 100%;
+    height: 57px;
+    background-color: #E3D9C0;
+    position: absolute;
+    bottom: 0;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    box-sizing: border-box;
+    padding-left: 20px;
+}
+
+.entrance-camera-checkout-header-text {
+    font-size: 24px;
+}
+
+.check-out-input-left-wrapper {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    height: max-content;
+}
+
+.check-out-input-right-wrapper {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    height: max-content;
+}
+
+.check-out-slip-number-input-wrapper {
+    width: 530px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.check-out-slip-number-input-header {
+    font-size: 24px;
+    margin-top: 49px;
+    margin-bottom: 0;
+}
+
+.check-out-slip-number-input {
+    width: 100%;
+    height: 48px;
+    border: none;
+    border-radius: 10px;
+    background-color: #EDE5CD;
+    font-size: 24px;
+    box-sizing: border-box;
+    padding-left: 20px;
+    font-family: "JetBrains Mono", monospace;
+    outline: none;
+}
+
+.check-out-slip-number-input:disabled {
+    cursor: not-allowed;
+}
+
+.check-out-vehicle-type-dropdown-wrapper {
+    width: 530px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.check-out-vehicle-type-dropdown-header {
+    font-size: 24px;
+    margin-bottom: 0;
+    margin-top: 15px;
+}
+
+.check-out-vehicle-type-dropdown-button-wrapper {
+    position: relative;
+}
+
+.check-out-vehicle-type-dropdown-button {
+    width: 100%;
+    height: 48px;
+    border: none;
+    border-radius: 10px;
+    background-color: #EDE5CD;
+    font-size: 24px;
+    box-sizing: border-box;
+    padding-left: 20px;
+    font-family: "JetBrains Mono", monospace;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.triangle-down-vehicle-type-check-out {
+    position: absolute;
+    width: 0;
+    height: 0;
+    bottom: 10px;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-top: 25px solid #FDF6E3;
+    border-radius: 3px;
+    right: 20px;
+    transition: border-top 200ms ease;
+}
+
+.check-out-vehicle-type-dropdown-button:hover {
+    cursor: pointer;
+}
+
+.check-out-vehicle-type-dropdown-button:hover .triangle-down-vehicle-type-check-out {
+    border-top: 25px solid #E3D9C0;
+}
+
+.check-out-vehicle-type-dropdown-button:disabled .triangle-down-vehicle-type-check-out {
+    border-top: 25px solid #FDF6E3;
+}
+
+.check-out-vehicle-type-dropdown-button:disabled{
+    cursor: not-allowed;
+}
+
+.check-out-vehicle-type-dropdown-list-wrapper {
+    position: absolute;
+    top: 52px;
+}
+
+.check-out-vehicle-type-dropdown-list {
+    width: 530px;
+    height: 48px;
+    border: none;
+    background-color: #EDE5CD;
+    font-size: 24px;
+    box-sizing: border-box;
+    padding-left: 20px;
+    font-family: "JetBrains Mono", monospace;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    transition: background-color 200ms ease;
+}
+
+.check-out-vehicle-type-dropdown-list:hover {
+    cursor: pointer;
+    background-color: #E3D9C0;
+}
+
+.check-out-vehicle-type-dropdown-list:first-of-type {
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+}
+
+.check-out-vehicle-type-dropdown-list:not(:first-of-type):not(:last-of-type) {
+    border-radius: 0;
+    border-top: 1px solid black;
+}
+
+.check-out-vehicle-type-dropdown-list:last-of-type {
+    border-top: 1px solid black;
+    border-top-right-radius: 0;
+    border-top-left-radius: 0;
+}
+
+.check-out-vehicle-type-dropdown-list:only-of-type {
+    border-top: none;
+    border-radius: 10px;
+}
+
+.check-out-voucher-code-input-wrapper {
+    width: 530px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.check-out-voucher-code-input-header {
+    font-size: 24px;
+    margin-top: 15px;
+    margin-bottom: 0;
+}
+
+.check-out-voucher-code-input {
+    width: 100%;
+    height: 48px;
+    border: none;
+    border-radius: 10px;
+    background-color: #EDE5CD;
+    font-size: 24px;
+    box-sizing: border-box;
+    padding-left: 20px;
+    font-family: "JetBrains Mono", monospace;
+    outline: none;
+}
+
+.check-out-voucher-code-input:disabled {
+    cursor: not-allowed;
+}
+
+.ticket-payment-submission-container {
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+    max-width: 700px;
+    background-color: #EDE5CD;
+    align-items: center;
+    box-sizing: border-box;
+    padding-top: 40px;
+    position: relative;
+    @media (width < 1500px) {
+        width: 540px;
+    }
+    @media (width < 1200px) {
+        width: 380px;
+    }
+}
+
+.ticket-payment-submission-error-notification {
+    position: absolute;
+    top: 10px;
+    color: #DC322F;
+}
+
+.ticket-payment-submission-header {
+    font-size: 24px;
+}
+
+.ticket-payment-submission-details-wrapper {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    box-sizing: border-box;
+    padding-left: 20px;
+}
+
+.submission-text {
+    font-size: 24px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.payment-submission-detail-wrapper {
+    display: flex;
+    flex-direction: row;
+}
+
+.ticket-payment-summary-wrapper {
+    position: absolute;
+    bottom: 20px;
+    width: 640px;
+    display: flex;
+    flex-direction: column;
+}
+
+.ticket-payment-summary-details-wrapper {
+    display: flex;
+    flex-direction: row;
+}
+
+.ticket-payment-summary-text {
+    font-size: 36px;
+    margin-bottom: 0;
+    margin-top: 0;
+}
+
+.ticket-payment-summary-reset-button {
+    margin-top: 25px;
+    width: 100%;
+    height: 48px;
+    border-radius: 10px;
+    border: none;
+    background-color: #65625B;
+    color: white;
+    font-size: 24px;
+    align-items: center;
+    font-family: "JetBrains Mono", monospace;
+    bottom: 20px;
+    margin-bottom: -13px;
+}
+
+.ticket-payment-summary-reset-button:hover {
+    cursor: pointer;
+}
+
+.ticket-payment-summary-reset-button[clicked] {
+    animation: clickAnimation 200ms ease;
+}
+
+.ticket-payment-button {
+    margin-top: 25px;
+    width: 100%;
+    height: 48px;
+    border-radius: 10px;
+    border: none;
+    background-color: #65625B;
+    color: white;
+    font-size: 24px;
+    align-items: center;
+    font-family: "JetBrains Mono", monospace;
+    bottom: 20px;
+}
+
+.ticket-payment-button:hover {
+    cursor: pointer;
+}
+
+.ticket-payment-button[clicked] {
+    animation: clickAnimation 200ms ease;
+}
+
+.ticket-payment-button:disabled {
+    cursor: not-allowed;
+}

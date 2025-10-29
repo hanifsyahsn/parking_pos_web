@@ -1,0 +1,69 @@
+.modal-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.modal-content {
+    text-align: center;
+    font-family: "JetBrains Mono", monospace;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    z-index: 100;
+    width: 985px;
+    height: 573px;
+    background-color: #E3D9C0;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.modal-header-text {
+    font-size: 48px;
+}
+
+.modal-information-detail {
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 90%;
+}
+
+.modal-information-row {
+    display: flex;
+    flex-direction: row;
+}
+
+.modal-information-row-text {
+    margin-top: 0;
+    margin-bottom: 0;
+    font-size: 32px;
+}
+
+.modal-receipt-footer {
+    font-size: 32px;
+}
+
+.modal-close-button {
+    position: absolute;
+    bottom: 20px;
+    font-family: "JetBrains Mono", monospace;
+    border: none;
+    width: max-content;
+    background-color: #E3D9C0;
+}
+
+.modal-close-button:hover {
+    cursor: pointer;
+}

@@ -1,0 +1,308 @@
+.check-in-container {
+    display: flex;
+    flex-direction: row;
+    height: 100vh;
+}
+
+.check-in-input-container {
+    flex-shrink: 1;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    background-color: #FDF6E3;
+}
+
+.check-in-input-header {
+    font-size: 48px;
+    width: max-content;
+    margin-left: 40px;
+    margin-top: 20px;
+}
+
+.check-in-input-wrapper {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    margin-left: 40px;
+}
+
+.vehicle-license-input-wrapper {
+    display: flex;
+    flex-direction: column;
+    width: 530px;
+    height: max-content;
+}
+
+.vehicle-license-input-header {
+    font-size: 24px;
+    margin-bottom: 0;
+}
+
+.vehicle-license-input {
+    width: 100%;
+    height: 48px;
+    border: none;
+    border-radius: 10px;
+    background-color: #EDE5CD;
+    font-size: 24px;
+    box-sizing: border-box;
+    padding-left: 20px;
+    font-family: "JetBrains Mono", monospace;
+
+}
+
+.vehicle-license-input:focus {
+    outline: none;
+    border: none;
+    font-size: 24px;
+    box-sizing: border-box;
+    padding-left: 20px;
+    font-family: "JetBrains Mono", monospace;
+}
+
+.vehicle-license-input:disabled {
+    cursor: not-allowed;
+}
+
+.vehicle-type-dropdown-wrapper {
+    display: flex;
+    flex-direction: column;
+    height: max-content;
+    width: 440px;
+    @media (width > 1755px) {
+        width: 530px;
+    }
+}
+
+.vehicle-type-dropdown-header {
+    font-size: 24px;
+    margin-bottom: 0;
+}
+
+.vehicle-type-dropdown {
+    width: 100%;
+    height: 48px;
+    border: none;
+    border-radius: 10px;
+    background-color: #EDE5CD;
+    box-sizing: border-box;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 24px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-left: 20px;
+    position: relative;
+}
+
+.vehicle-type-dropdown:hover {
+    cursor: pointer;
+}
+
+.vehicle-type-dropdown:disabled{
+    cursor: not-allowed;
+}
+
+.triangle-down-check-in {
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-top: 25px solid #FDF6E3;
+    border-radius: 3px;
+    right: 20px;
+    transition: border-top 200ms ease;
+}
+
+.vehicle-type-dropdown:hover .triangle-down-check-in {
+    border-top: 25px solid #E3D9C0;
+}
+
+.vehicle-type-dropdown:disabled .triangle-down-check-in {
+    border-top: 25px solid #FDF6E3;
+}
+
+.vehicle-type-dropdown-list-wrapper {
+    margin-top: 5px;
+    position: relative;
+}
+
+.vehicle-type-dropdown-list-container {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+}
+
+.vehicle-type-dropdown-list {
+    width: 530px;
+    height: 48px;
+    border: none;
+    background-color: #EDE5CD;
+    box-sizing: border-box;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 24px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-left: 20px;
+    transition: background-color 200ms ease;
+}
+
+.vehicle-type-dropdown-list:hover {
+    cursor: pointer;
+    background-color: #E3D9C0;
+}
+
+.vehicle-type-dropdown-list:first-of-type {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.vehicle-type-dropdown-list:not(:first-of-type):not(:last-of-type) {
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+    border-radius: 0;
+}
+
+.vehicle-type-dropdown-list:last-of-type {
+    border-top: 1px solid black;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.vehicle-type-dropdown-list:only-of-type {
+    border-top: none;
+    border-radius: 10px;
+}
+
+.entrance-camera-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 810px;
+    margin-top: 20px;
+}
+
+.entrance-camera {
+    border-radius: 10px;
+    width: 97%;
+    height: 97%;
+    background-color: #65625B;
+    position: relative;
+}
+
+.entrance-camera-header {
+    width: 100%;
+    height: 57px;
+    background-color: #E3D9C0;
+    position: absolute;
+    bottom: 0;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    box-sizing: border-box;
+    padding-left: 20px;
+}
+
+.entrance-camera-header-text {
+    font-size: 24px;
+}
+
+.ticket-submission-component {
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 700px;
+    height: 100%;
+    background-color: #E3D9C0;
+    box-sizing: border-box;
+    padding-top: 40px;
+    position: relative;
+}
+
+.ticket-submission-error-notification {
+    position: absolute;
+    top: 10px;
+    color: #DC322F;
+}
+
+.ticket-submission-header {
+    font-size: 24px;
+}
+
+.ticket-submission-details {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    box-sizing: border-box;
+    padding-left: 20px;
+}
+
+.submission-detail-wrapper {
+    width: max-content;
+    height: 40px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+    font-size: 24px;
+}
+
+.ticket-submission-button{
+    position: absolute;
+    width: 91%;
+    height: 48px;
+    border-radius: 10px;
+    border: none;
+    background-color: #65625B;
+    color: white;
+    font-size: 24px;
+    align-items: center;
+    font-family: "JetBrains Mono", monospace;
+    bottom: 20px;
+}
+.ticket-submission-button:hover {
+    cursor: pointer;
+}
+.ticket-submission-button[clicked]{
+    animation: clickAnimation 200ms ease;
+}
+
+.ticket-submission-button:disabled {
+    cursor: not-allowed;
+}
+
+.reset-submission-button{
+    position: absolute;
+    width: 91%;
+    height: 48px;
+    border-radius: 10px;
+    border: none;
+    background-color: #65625B;
+    color: white;
+    font-size: 24px;
+    align-items: center;
+    font-family: "JetBrains Mono", monospace;
+    bottom: 80px;
+}
+
+.reset-submission-button:hover {
+    cursor: pointer;
+}
+.reset-submission-button[clicked]{
+    animation: clickAnimation 200ms ease;
+}
+
+.reset-submission-button:disabled {
+    cursor: not-allowed;
+}
